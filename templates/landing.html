@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Navigation for Vivasayi Schemes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="page-landing">
+    <header class="site-header">
+        <div class="site-header__inner">
+            <a class="brand" href="{{ url_for('index') }}">
+                <span class="brand__mark" aria-hidden="true"></span>
+                <span class="brand__text">Vivasayi Schemes</span>
+            </a>
+
+            <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="nav-toggle__bar" aria-hidden="true"></span>
+                <span class="nav-toggle__bar" aria-hidden="true"></span>
+                <span class="nav-toggle__bar" aria-hidden="true"></span>
+            </button>
+
+            <nav id="site-nav" class="site-nav" data-nav-panel aria-label="Primary">
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#capabilities">Capabilities</a>
+                <a href="#team">Team</a>
+                <a class="nav-cta" href="{{ url_for('index') }}#form">Form</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero__overlay" aria-hidden="true"></div>
+            <div class="hero__content">
+                <p class="eyebrow">Government welfare discovery</p>
+                <h1>Smart Navigation for Vivasayi Schemes</h1>
+                <p class="hero__subtitle">Simplifying Government Welfare through Intelligent Data Mapping</p>
+                <div class="hero__actions">
+                    <a class="btn btn--primary btn--lg" href="{{ url_for('index') }}#form">Explore Project</a>
+                    <a class="btn btn--ghost btn--lg" href="#about">Learn more</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section section--alt">
+            <div class="section__inner">
+                <h2>About</h2>
+                <p class="lead">
+                    This portal helps farmers quickly understand which central and state schemes may be relevant,
+                    using a simple profile form and clear, citizen-friendly presentation.
+                </p>
+            </div>
+        </section>
+
+        <section id="capabilities" class="section">
+            <div class="section__inner">
+                <h2>Capabilities</h2>
+                <div class="feature-grid">
+                    <article class="feature-card">
+                        <h3>Profile-based mapping</h3>
+                        <p>Collect key farmer attributes and route users to eligible scheme information.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h3>Multilingual support</h3>
+                        <p>Present scheme titles and descriptions in the user’s preferred language when available.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h3>Official sources</h3>
+                        <p>Each scheme links to its official website for authentic application details.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="team" class="section section--alt">
+            <div class="section__inner">
+                <h2>Team</h2>
+                <p class="lead">
+                    Built as a lightweight frontend layer over a Flask backend—focused on clarity, accessibility,
+                    and a trustworthy government-portal feel.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <p>Smart Navigation for Vivasayi Schemes</p>
+            <a class="footer-link" href="{{ url_for('index') }}#form">Go to eligibility form</a>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+</body>
+</html>
